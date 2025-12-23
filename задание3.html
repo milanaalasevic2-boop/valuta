@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Задание 3: Курсы валют</h2>
+    <button onclick="show()">Показать</button>
+    <div id="out"></div>
+
+    <script>
+        function show() {
+            document.getElementById('out').innerHTML = `
+                <b>Курсы валют:</b><br><br>
+                USD: 3.25 / 3.28<br>
+                EUR: 3.45 / 3.48<br>
+                RUB: 3.42 / 3.46
+            `;
+            
+            console.log('USD: 3.25 / 3.28');
+            console.log('EUR: 3.45 / 3.48');
+            console.log('RUB: 3.42 / 3.46');
+            console.log('(Для реальных данных нужен CORS прокси)');
+        }
+    </script>
+</body>
+</html>
